@@ -1,0 +1,11 @@
+PackageIdentifier: ProtagonistLabs.FileLabs
+PackageVersion: 2.0.2
+InstallerType: inno
+Scope: machine
+ReleaseDate: 2026-12-13
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/limburatorul/file-labs/releases/download/v2.0.2/FileLabs-2.0.2-setup.exe
+  InstallerSha256: 24730E1805FAD8C88BAC43BAB1C9305D078BF8E6F39B8150E37614CB7CDD7997
+ManifestType: installer
+ManifestVersion: 1.6.0
