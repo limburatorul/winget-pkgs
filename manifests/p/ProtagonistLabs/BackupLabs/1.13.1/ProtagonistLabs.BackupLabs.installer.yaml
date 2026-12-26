@@ -1,0 +1,11 @@
+PackageIdentifier: ProtagonistLabs.BackupLabs
+PackageVersion: 1.13.1
+InstallerType: inno
+Scope: machine
+ReleaseDate: 2026-12-26
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/limburatorul/backup-labs/releases/download/v1.13.1/BackupLabs-1.13.1-setup.exe
+  InstallerSha256: EE1B0A4CFD0E811019393EA3DBF118C6CF21F1D02F1100A9723BAD4AE299231B
+ManifestType: installer
+ManifestVersion: 1.6.0
