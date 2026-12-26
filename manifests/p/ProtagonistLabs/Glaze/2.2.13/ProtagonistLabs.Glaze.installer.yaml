@@ -1,0 +1,11 @@
+PackageIdentifier: ProtagonistLabs.Glaze
+PackageVersion: 2.2.13
+InstallerType: inno
+Scope: machine
+ReleaseDate: 2026-12-26
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/limburatorul/glaze/releases/download/v2.2.13/Glaze-Setup-2.2.13.exe
+  InstallerSha256: F0523C8066F6D776495FBE60EF715E23F34BA16B5BCABDE3F2C7062E16E41DC7
+ManifestType: installer
+ManifestVersion: 1.6.0
