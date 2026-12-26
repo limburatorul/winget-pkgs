@@ -1,0 +1,12 @@
+PackageIdentifier: ProtagonistLabs.SteamRadar
+PackageVersion: 0.9.5
+InstallerType: portable
+Commands:
+- steamradar
+ReleaseDate: 2026-12-26
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/limburatorul/steamradar/releases/download/v0.9.5/SteamRadar-0.9.5-portabil.exe
+  InstallerSha256: B875D3608C83C3407F1C4E3EF6B03D2D397AE126247263C301389C7AB4F8AFB8
+ManifestType: installer
+ManifestVersion: 1.6.0
