@@ -1,0 +1,11 @@
+PackageIdentifier: ProtagonistLabs.Nexus
+PackageVersion: 0.8.2
+InstallerType: nullsoft
+Scope: machine
+ReleaseDate: 2026-12-26
+Installers:
+- Architecture: x86
+  InstallerUrl: https://github.com/limburatorul/nexus/releases/download/v0.8.2/Nexus-Setup-0.8.2.exe
+  InstallerSha256: D55068730688A5FE192379DC044F7515BB26DF838640D7CB8F0F82BDB83609B8
+ManifestType: installer
+ManifestVersion: 1.6.0
