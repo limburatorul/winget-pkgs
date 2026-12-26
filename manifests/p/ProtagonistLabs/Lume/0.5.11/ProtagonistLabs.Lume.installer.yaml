@@ -1,0 +1,11 @@
+PackageIdentifier: ProtagonistLabs.Lume
+PackageVersion: 0.5.11
+InstallerType: nullsoft
+Scope: machine
+ReleaseDate: 2026-12-26
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/limburatorul/lume/releases/download/v0.5.11/Lume-0.5.11-x64.exe
+  InstallerSha256: 614763CB2D9CD038A1BBC191870210749A5E2FF165D792AB74B5FE61C32D03D5
+ManifestType: installer
+ManifestVersion: 1.6.0
