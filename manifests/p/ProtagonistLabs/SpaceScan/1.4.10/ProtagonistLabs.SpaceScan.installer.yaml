@@ -1,0 +1,11 @@
+PackageIdentifier: ProtagonistLabs.SpaceScan
+PackageVersion: 1.4.10
+InstallerType: inno
+Scope: machine
+ReleaseDate: 2026-12-26
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/limburatorul/spacescan/releases/download/v1.4.10/SpaceScan-1.4.10-setup.exe
+  InstallerSha256: E157A8F2E07375FCD5F4608F7752A86EC34E95B4C6179604B25EDD67A5F18877
+ManifestType: installer
+ManifestVersion: 1.6.0
