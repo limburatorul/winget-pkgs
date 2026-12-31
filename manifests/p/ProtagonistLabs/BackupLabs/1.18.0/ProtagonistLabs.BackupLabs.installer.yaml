@@ -1,0 +1,11 @@
+PackageIdentifier: ProtagonistLabs.BackupLabs
+PackageVersion: 1.18.0
+InstallerType: inno
+Scope: machine
+ReleaseDate: 2026-12-31
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/limburatorul/backup-labs/releases/download/v1.18.0/BackupLabs-1.18.0-setup.exe
+  InstallerSha256: E848BEF46038D4E64674C2544FA6B81641C2D751E60F7CD99F2B3EC11C8462B8
+ManifestType: installer
+ManifestVersion: 1.6.0
